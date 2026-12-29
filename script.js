@@ -155,7 +155,7 @@
   var form = doc.getElementById('contact-form');
   var formError = doc.getElementById('form-error');
   var formNote = doc.getElementById('form-note');
-  var CONTACT_EMAIL = 'reyrayfel@gmail.com';
+  var CONTACT_EMAIL = 'admin@ameliongtalesmanor.web.id';
 
   function setError(message) {
     if (!formError) return;

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miss Amelie&#x27;s Chaotic Room — MANOR TALES</title>
+  <meta name="description" content="Talk to Miss Amelie, the manor&#x27;s witty, nosy, dramatic resident. A local rule-based chat with gossip, secrets, and hints for the Ten Cursed Fables.">
+  <meta name="theme-color" content="#0b0908">
+  <meta name="author" content="Fameliya Liebi Labs">
+  <link rel="canonical" href="https://ameliongtalesmanor.web.id/amelie/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MANOR TALES">
+  <meta property="og:title" content="Miss Amelie&#x27;s Chaotic Room — MANOR TALES">
+  <meta property="og:description" content="Talk to Miss Amelie, the manor&#x27;s witty, nosy, dramatic resident. A local rule-based chat with gossip, secrets, and hints for the Ten Cursed Fables.">
+  <meta property="og:url" content="https://ameliongtalesmanor.web.id/amelie/">
+  <meta property="og:image" content="https://ameliongtalesmanor.web.id/amelie/img/amelie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/cinzel-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/cormorant-garamond-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="amelie.css">
+  <script src="amelie.js" defer></script>
+  <link rel="stylesheet" href="../library.css">
+</head>
+<body class="amelie-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="MANOR TALES — home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 43 12v18c0 8-8 13-19 15C13 43 5 38 5 30V12L24 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M24 8.5 38.5 15v14.6c0 6-6.2 10.2-14.5 12-8.3-1.8-14.5-6-14.5-12V15L24 8.5Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/>
+          <path d="M15 32V18l9 8 9-8v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="24" cy="30" r="1.6" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Manor Tales</span>
+          <span class="brand-sub">Fameliya Liebi Labs</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="../stories/index.html">Stories</a></li>
+          <li><a class="nav-link" href="../fables/index.html">Fables</a></li>
+          <li><a class="nav-link" href="../archive/index.html">Archive</a></li>
+          <li><a class="nav-link active" href="../amelie/index.html">Miss Amelie</a></li>
+          <li><a class="nav-link" href="../articles/index.html">Articles</a></li>
+          <li><a class="nav-link" href="../about.html">About</a></li>
+          <li><a class="nav-link" href="../index.html#apps">Apps</a></li>
+          <li><a class="nav-link" href="../index.html#tales-manor">TALES MANOR</a></li>
+          <li><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-ghost nav-cta" href="../index.html#tales-manor">Enter the manor</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="header-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <div class="amelie-wrap">
+      <div class="amelie-head">
+        <div>
+          <h1>Miss Amelie's Chaotic Room</h1>
+          <p>A talkative, nosy, slightly arrogant resident of the manor. She knows the fables, she knows the gossip, and she will absolutely tell you both.</p>
+        </div>
+        <span class="amelie-badge">Rule-based · no live AI</span>
+      </div>
+
+      <div class="room">
+        <aside class="amelie-card">
+          <img id="amelie-portrait" src="img/amelie.jpg" alt="Miss Amelie, a dramatic gothic manor resident in a dark dress, seated in a cluttered candlelit room" width="900" height="900">
+          <div class="plate">
+            <strong>Miss Amelie</strong>
+            <span>Resident. Archivist. Self-appointed keeper of secrets.</span><br>
+            <span class="amelie-mood" id="amelie-mood">delighted</span>
+          </div>
+        </aside>
+
+        <section class="chat" aria-label="Conversation with Miss Amelie">
+          <div class="chat-top"><i aria-hidden="true"></i> Miss Amelie is in. She has been in all day.</div>
+          <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Chat messages"></div>
+          <div class="chips" id="topic-chips" aria-label="Suggested topics"></div>
+          <form class="chat-form" id="chat-form" autocomplete="off">
+            <label class="skip-link" for="chat-input">Say something to Miss Amelie</label>
+            <input id="chat-input" type="text" maxlength="200" placeholder="Ask about a fable, a secret, or the house…">
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+
+      <p class="amelie-note">Miss Amelie is a <strong>local, rule-based character</strong> — every reply is written into this page's script. She does not use a live AI service, does not send your messages anywhere, and cannot learn new things. She can discuss all ten fables and give hints for their puzzles. <a href="../fables/index.html">Read the Ten Cursed Fables</a> first if you want the gossip to make sense.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="../index.html" aria-label="MANOR TALES — back to top">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 43 12v18c0 8-8 13-19 15C13 43 5 38 5 30V12L24 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M24 8.5 38.5 15v14.6c0 6-6.2 10.2-14.5 12-8.3-1.8-14.5-6-14.5-12V15L24 8.5Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/>
+          <path d="M15 32V18l9 8 9-8v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="24" cy="30" r="1.6" fill="currentColor"/>
+        </svg>
+          <span class="brand-text">
+            <span class="brand-name">Manor Tales</span>
+            <span class="brand-sub">Fameliya Liebi Labs</span>
+          </span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="../index.html">Home</a>
+          <a href="../stories/index.html">Stories</a>
+          <a href="../fables/index.html">Fables</a>
+          <a href="../archive/index.html">Archive</a>
+          <a href="../amelie/index.html">Miss Amelie</a>
+          <a href="../articles/index.html">Articles</a>
+          <a href="../about.html">About</a>
+          <a href="../privacy-policy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Use</a>
+          <a href="../disclaimer.html">Disclaimer</a>
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#tales-manor">TALES MANOR</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Fameliya Liebi Labs. All rights reserved.</p>
+        <p class="footer-motto">The house remembers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../script.js" defer></script>
+  <script src="../library.js" defer></script>
+</body>
+</html>

@@ -85,7 +85,7 @@ python3 -m http.server 8000
 
 ## Things to update before launch
 
-- **Contact email:** the contact form opens the visitor's email app addressed to `hello@ameliongtalesmanor.web.id`. Change `CONTACT_EMAIL` in `script.js` and the `data-email` attribute on the "Copy address" button if you use a different address. The form does not send or store anything itself.
+- **Contact email:** the contact form opens the visitor's email app addressed to `admin@ameliongtalesmanor.web.id`. Change `CONTACT_EMAIL` in `script.js` and the `data-email` attribute on the "Copy address" button if you use a different address. The form does not send or store anything itself.
 - **Social preview image:** `og:image` points to `https://ameliongtalesmanor.web.id/images/manor-hero.png`. Update it if the domain changes.
 
 ## Notes

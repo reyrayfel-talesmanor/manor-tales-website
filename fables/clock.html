@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Clockmaker&#x27;s Debt — Ten Cursed Fables | MANOR TALES</title>
+  <meta name="description" content="An owl who sells spare minutes to the desperate discovers where they come from. An original interactive dark fable with branching choices, hidden clues and multiple endings.">
+  <meta name="theme-color" content="#0b0908">
+  <meta name="author" content="Fameliya Liebi Labs">
+  <link rel="canonical" href="https://ameliongtalesmanor.web.id/fables/clock.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MANOR TALES">
+  <meta property="og:title" content="The Clockmaker&#x27;s Debt — Ten Cursed Fables | MANOR TALES">
+  <meta property="og:description" content="An owl who sells spare minutes to the desperate discovers where they come from. An original interactive dark fable with branching choices, hidden clues and multiple endings.">
+  <meta property="og:url" content="https://ameliongtalesmanor.web.id/fables/clock.html">
+  <meta property="og:image" content="https://ameliongtalesmanor.web.id/fables/img/clock.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/cinzel-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/cormorant-garamond-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="fable.css">
+  <script src="fables-data.js" defer></script>
+  <script src="fables-data2.js" defer></script>
+  <script src="fable-engine.js" defer></script>
+  <link rel="stylesheet" href="../library.css">
+</head>
+<body class="fable-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="MANOR TALES — home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 43 12v18c0 8-8 13-19 15C13 43 5 38 5 30V12L24 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M24 8.5 38.5 15v14.6c0 6-6.2 10.2-14.5 12-8.3-1.8-14.5-6-14.5-12V15L24 8.5Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/>
+          <path d="M15 32V18l9 8 9-8v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="24" cy="30" r="1.6" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Manor Tales</span>
+          <span class="brand-sub">Fameliya Liebi Labs</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="../stories/index.html">Stories</a></li>
+          <li><a class="nav-link active" href="../fables/index.html">Fables</a></li>
+          <li><a class="nav-link" href="../archive/index.html">Archive</a></li>
+          <li><a class="nav-link" href="../amelie/index.html">Miss Amelie</a></li>
+          <li><a class="nav-link" href="../articles/index.html">Articles</a></li>
+          <li><a class="nav-link" href="../about.html">About</a></li>
+          <li><a class="nav-link" href="../index.html#apps">Apps</a></li>
+          <li><a class="nav-link" href="../index.html#tales-manor">TALES MANOR</a></li>
+          <li><a class="nav-link" href="../index.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-ghost nav-cta" href="../index.html#tales-manor">Enter the manor</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="header-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <div class="fable-wrap v-clock t-brass">
+      <div class="fable-hero">
+        <img src="img/clock.jpg" alt="An owl who sells spare minutes to the desperate discovers where they come from." width="1100" height="1100" fetchpriority="high">
+        <div class="fable-hero-veil" aria-hidden="true"></div>
+        <div class="fable-hero-copy">
+          <p class="fable-kicker">Fable II · Ten Cursed Fables</p>
+          <h1 class="fable-title">The Clockmaker&#x27;s Debt</h1>
+          <p class="fable-sub">An owl who sells spare minutes to the desperate discovers where they come from.</p>
+        </div>
+      </div>
+      <div class="fable-bar">
+        <a href="index.html">← All ten fables</a>
+        <div class="fable-progress" id="fable-progress" aria-hidden="true"></div>
+        <span>6 min · 3 endings</span>
+      </div>
+      <div class="fable-stage" id="fable-stage" data-fable="clock" aria-live="polite"></div>
+      <div class="fable-clue" id="fable-clue" role="status"></div>
+      <div class="fable-clues" id="fable-clues" aria-label="Clues found"></div>
+      <p class="fable-note">A rule-based interactive fable. Your choices are not saved to any server — only your clues stay in this browser. <a href="../amelie/index.html">Ask Miss Amelie for a hint</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="../index.html" aria-label="MANOR TALES — back to top">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 43 12v18c0 8-8 13-19 15C13 43 5 38 5 30V12L24 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M24 8.5 38.5 15v14.6c0 6-6.2 10.2-14.5 12-8.3-1.8-14.5-6-14.5-12V15L24 8.5Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/>
+          <path d="M15 32V18l9 8 9-8v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="24" cy="30" r="1.6" fill="currentColor"/>
+        </svg>
+          <span class="brand-text">
+            <span class="brand-name">Manor Tales</span>
+            <span class="brand-sub">Fameliya Liebi Labs</span>
+          </span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="../index.html">Home</a>
+          <a href="../stories/index.html">Stories</a>
+          <a href="../fables/index.html">Fables</a>
+          <a href="../archive/index.html">Archive</a>
+          <a href="../amelie/index.html">Miss Amelie</a>
+          <a href="../articles/index.html">Articles</a>
+          <a href="../about.html">About</a>
+          <a href="../privacy-policy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Use</a>
+          <a href="../disclaimer.html">Disclaimer</a>
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#tales-manor">TALES MANOR</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Fameliya Liebi Labs. All rights reserved.</p>
+        <p class="footer-motto">The house remembers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../script.js" defer></script>
+  <script src="../library.js" defer></script>
+</body>
+</html>

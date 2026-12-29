@@ -789,7 +789,7 @@ def homepage():
                 <span>Open in email app</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
               </button>
-              <button class="btn btn-line btn-copy" type="button" id="copy-email" data-email="hello@ameliongtalesmanor.web.id">Copy address</button>
+              <button class="btn btn-line btn-copy" type="button" id="copy-email" data-email="admin@ameliongtalesmanor.web.id">Copy address</button>
             </div>
             <p class="form-note" id="form-note" aria-live="polite"></p>
           </form>
